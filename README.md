@@ -1,7 +1,7 @@
 # The Solana One-Liner Open
 
 [![make.fun](https://make.fun/badge/u-hamsyh-the-solana-one-liner-open-d06f1b73.svg)](https://make.fun/c/u-hamsyh-the-solana-one-liner-open-d06f1b73)
-[![make.fun](https://make.fun/badge/u-hamsyh-the-solana-one-liner-open-d06f1b73/<owner>/<repo>/rank.svg)](https://make.fun/c/u-hamsyh-the-solana-one-liner-open-d06f1b73)
+[![make.fun](https://make.fun/badge/u-hamsyh-the-solana-one-liner-open-d06f1b73/Arkanjak/u-hamsyh-the-solana-one-liner-open-d06f1b73/rank.svg)](https://make.fun/c/u-hamsyh-the-solana-one-liner-open-d06f1b73)
 
 A one-line pitch for Solana, written for a layperson: the network and
 what it lets anyone do, in under a second and for less than a penny.
